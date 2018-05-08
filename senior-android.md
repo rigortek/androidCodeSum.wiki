@@ -1,2 +1,5 @@
-android tombstone分析
+### android tombstone分析
 https://source.android.com/devices/tech/debug/native-crash
+
+### android-binder-ipc-implementation
+https://www.slideshare.net/pchethan/android-binder-ipc-implementation
