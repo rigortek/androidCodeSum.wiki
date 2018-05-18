@@ -1,3 +1,7 @@
+
+### android Pair
+http://developer.android.com/reference/android/util/Pair.html
+
 ### android tombstone分析
 https://source.android.com/devices/tech/debug/native-crash
 
