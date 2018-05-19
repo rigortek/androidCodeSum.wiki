@@ -2,6 +2,8 @@
 ### Runnable vs Callable vs Future
 https://stackoverflow.com/questions/141284/the-difference-between-the-runnable-and-callable-interfaces-in-java
 
+https://www.journaldev.com/1090/java-callable-future-example
+
 ### android Pair
 http://developer.android.com/reference/android/util/Pair.html
 
