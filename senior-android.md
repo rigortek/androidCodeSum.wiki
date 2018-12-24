@@ -1,4 +1,13 @@
 
+### 获取签名git
+ https://github.com/bihe0832/Android-GetAPKInfo
+
+ java -jar /home/robin/Android/Sdk/build-tools/25.0.0/lib/apksigner.jar verify -v xxx.apk 
+ DOES NOT VERIFY
+ ERROR: JAR signer CERT.RSA: JAR signature META-INF/CERT.SF indicates the APK is signed using APK Signature 
+ Scheme v2 but no such signature was found. Signature stripped?
+
+
 ### Runnable vs Callable vs Future
 https://stackoverflow.com/questions/141284/the-difference-between-the-runnable-and-callable-interfaces-in-java
 
