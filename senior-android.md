@@ -1,4 +1,14 @@
 
+ARouter
+
+https://github.com/ikew0ng/SwipeBackLayout
+
+Android studio 复制到下一行
+ctrl + D
+
+
+***
+
 ### 获取签名git
  https://github.com/bihe0832/Android-GetAPKInfo
 
