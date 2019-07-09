@@ -1,5 +1,13 @@
 
 
+原生代码崩溃问题的类型
+https://source.android.com/devices/tech/debug/native-crash
+
+addr2line在此：
+~/Android/Sdk/ndk-bundle/toolchains/arm-linux-androideabi-4.9/prebuilt/linux-x86_64/bin/arm-linux-androideabi-addr2line
+
+***
+
 ### 3.  java.lang.IllegalArgumentException: parameter must be a descendant of this view
 [preventing-catching-illegalargumentexception-parameter-must-be-a-descendant-of](https://stackoverflow.com/questions/7100555/preventing-catching-illegalargumentexception-parameter-must-be-a-descendant-of)
 
