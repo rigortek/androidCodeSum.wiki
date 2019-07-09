@@ -1,10 +1,17 @@
 
-
-原生代码崩溃问题的类型
-https://source.android.com/devices/tech/debug/native-crash
+### 4.addr2line
 
 addr2line在此：
+
 ~/Android/Sdk/ndk-bundle/toolchains/arm-linux-androideabi-4.9/prebuilt/linux-x86_64/bin/arm-linux-androideabi-addr2line
+
+使用方法：
+
+arm-linux-androideabi-addr2line -C -f -e obj/local/armeabi/libXXX.so <address>
+
+原生代码崩溃问题的类型
+
+https://source.android.com/devices/tech/debug/native-crash
 
 ***
 
