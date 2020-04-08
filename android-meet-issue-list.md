@@ -1,4 +1,17 @@
 
+
+### 9.synchronized method/statement方法及语句 
+
+https://docs.oracle.com/javase/tutorial/essential/concurrency/locksync.html https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html
+
+### 8. Android Support Library
+
+什么要提供Support Library？ 最主要的原因就是：为了能在低版本的Android系统上使用高版本的SDK才具有的新功能、新特性。比如，Fragment，ActionBar、Material Design风格等。
+https://developer.android.com/topic/libraries/support-library/packages.html
+
+### 7. 各个版本Gradle插件需要的对应的Gradle版本和Build Tools版本支持：
+https://developer.android.com/studio/releases/gradle-plugin.html
+
 ### 6. 如何在android中的广播发送者和接收者中设置权限
 
 http://androidcookie.com/android-890.html
