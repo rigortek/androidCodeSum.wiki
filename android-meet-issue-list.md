@@ -296,6 +296,7 @@ https://developer.android.com/studio/releases/gradle-plugin.html
 
 ### 6. 如何在android中的广播发送者和接收者中设置权限
 
+https://www.thinbug.com/q/11770794
 http://androidcookie.com/android-890.html
 
 ### 5. Why Does The Segmentation Fault Occur on Linux / UNIX Systems?
